@@ -41,6 +41,8 @@ npx skills@latest add WonderMountain/agent-skills --skill feishu-miaoda-context 
 - “能运行”不等于“已闭环”，交付类 Skill 必须包含真实验收标准。
 - 尚未成熟的 Skill 使用 `metadata.internal: true`，不得进入正式目录。
 
+完整目标、当前成熟度和晋级条件见[《团队 Skill 治理成熟度标准》](./docs/skill-governance-maturity.md)。
+
 ## 参与贡献
 
 请先阅读 [CONTRIBUTING.md](./CONTRIBUTING.md)。安全问题请按 [SECURITY.md](./SECURITY.md) 私下报告，不要公开提交敏感信息。

@@ -1,5 +1,7 @@
 # Agent Skills 仓库规则
 
+治理目标、成熟度分级和晋级条件以 `docs/skill-governance-maturity.md` 为共同基线。
+
 ## 仓库边界
 
 - 本仓库公开，只允许保存可公开传播的通用知识和流程。
