@@ -1,0 +1,7 @@
+interface:
+  display_name: "飞书妙搭背景知识"
+  short_description: "理解飞书妙搭的能力边界、工程定位与成熟应用交付方式"
+  default_prompt: "使用 $feishu-miaoda-context 分析这个需求是否适合妙搭，以及应如何开发、治理和验收。"
+
+policy:
+  allow_implicit_invocation: true
